@@ -1,0 +1,4 @@
+.env
+__pycache__/
+data/sales_limpo.csv
+.venv/
