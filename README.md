@@ -20,8 +20,8 @@ Painel e chat sobre vendas. O Python calcula, a IA só explica.
 Receita média por cliente e gráfico das cinco cidades que mais vendem.
 
 ## Telas
-![Painel](prints/painel.png)
-![Conversa](prints/chat.png)
+![Painel](Prints/painel.png)
+![Conversa](Prints/chat.png)
 
 ## Tecnologias
 Python, pandas, Streamlit, Plotly e OpenRouter.
