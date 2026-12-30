@@ -18,3 +18,16 @@ Painel e chat sobre vendas. O Python calcula, a IA só explica.
 ## Melhorias
 
 Receita média por cliente e gráfico das cinco cidades que mais vendem.
+
+## Telas
+![Painel](prints/painel.png)
+![Conversa](prints/chat.png)
+
+## Tecnologias
+Python, pandas, Streamlit, Plotly e OpenRouter.
+
+## Como funciona
+O modelo escolhe uma ferramenta, o Python faz o cálculo e a IA explica o resultado.
+
+## Créditos
+Projeto baseado nas aulas do curso, com melhorias próprias.
